@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryannveer27/DSA-questions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0008-string-to-integer-atoi](https://github.com/aryannveer27/DSA-questions/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/aryannveer27/DSA-questions/tree/master/0014-longest-common-prefix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Sliding Window
