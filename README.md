@@ -144,11 +144,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0100-same-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Manacher
 |  |
@@ -162,4 +164,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
