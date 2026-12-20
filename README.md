@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aryannveer27/DSA-questions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/aryannveer27/DSA-questions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/aryannveer27/DSA-questions/tree/master/0119-pascals-triangle-ii) |
+| [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryannveer27/DSA-questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/aryannveer27/DSA-questions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/aryannveer27/DSA-questions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryannveer27/DSA-questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/aryannveer27/DSA-questions/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
 |  |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/aryannveer27/DSA-questions/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryannveer27/DSA-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryannveer27/DSA-questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## Trie
