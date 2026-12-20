@@ -3,18 +3,15 @@ import java.util.*;
 
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-
-        HashMap<Integer, Integer> map = new HashMap<>();
-
-        for (int i = 0; i < nums.length; i++) {
-
-            if (map.containsKey(nums[i])) {
+        HashMap<Integer,Integer> map = new HashMap<>();
+        for(int val : nums){
+            if(map.containsKey(val)){
                 return true;
             }
-
-            map.put(nums[i], i);
+            map.put(val, 1);
         }
-
         return false;
+
+       
     }
 }
