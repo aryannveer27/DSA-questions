@@ -143,13 +143,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Manacher
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/aryannveer27/DSA-questions/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
