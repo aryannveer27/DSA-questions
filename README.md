@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aryannveer27/DSA-questions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/aryannveer27/DSA-questions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/aryannveer27/DSA-questions/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryannveer27/DSA-questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/aryannveer27/DSA-questions/tree/master/0704-binary-search) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/aryannveer27/DSA-questions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryannveer27/DSA-questions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aryannveer27/DSA-questions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Enumeration
 |  |
@@ -94,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/aryannveer27/DSA-questions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryannveer27/DSA-questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/aryannveer27/DSA-questions/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aryannveer27/DSA-questions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## String
@@ -128,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/aryannveer27/DSA-questions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryannveer27/DSA-questions/tree/master/0217-contains-duplicate) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryannveer27/DSA-questions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryannveer27/DSA-questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -181,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/aryannveer27/DSA-questions/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/aryannveer27/DSA-questions/tree/master/0102-binary-tree-level-order-traversal) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aryannveer27/DSA-questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
